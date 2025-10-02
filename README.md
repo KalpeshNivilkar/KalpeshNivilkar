@@ -1,7 +1,7 @@
 # 💫 About Me:
 👋 Hi, I’m Kalpesh Nivilkar<br>
 🎓 Pursuing B.E. in Artificial Intelligence & Data Science (Graduating 2027)<br>
-💻 Passionate Full-Stack Developer and aspiring Data Scientist
+💻 Passionate Software Developer and aspiring Data Scientist
 <br>🤖 Aspiring Full-Stack & AI Developer passionate about Machine Learning, AI, and Data-Driven Applications<br><br>💻 Technical Skills<br>- Languages & Core: Python, JavaScript<br>- Frontend: React, JavaScript, HTML, CSS<br>- Backend: Flask, JWT Authentication<br>- Databases: MySQL<br>- Other Interests: Data Analysis, AI/ML Integration<br><br>🚀Current Focus<br>- Building scalable web applications with Flask & React<br>- Exploring AI/ML models for real-world problem solving<br>- Strengthening skills in data visualization and statistics<br><br>⚡Beyond Coding<br>- 🏋️ Fitness trainer helping people with transformations<br>- 🏹 Archery & 🚴 Biking enthusiast<br>- 🍰 Budding entrepreneur running a cake shop<br><br>✨ Code. Create. Improve. Repeat.
 
 
