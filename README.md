@@ -150,12 +150,4 @@ Other interests:
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KalpeshNivilkar\&show_icons=true\&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KalpeshNivilkar\&layout=compact\&theme=transparent)
-
----
-
 ### ✨ Code. Create. Improve. Repeat.
