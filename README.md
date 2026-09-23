@@ -1,32 +1,161 @@
-# 💫 About Me:
-👋 Hi, I’m Kalpesh Nivilkar<br>
-🎓 Pursuing B.E. in Artificial Intelligence & Data Science (Graduating 2027)<br>
-💻 Passionate Software Developer and aspiring Data Scientist
-<br>🤖 Aspiring Full-Stack & AI Developer passionate about Machine Learning, AI, and Data-Driven Applications<br><br>💻 Technical Skills<br>- Languages & Core: Python, JavaScript<br>- Frontend: React, JavaScript, HTML, CSS<br>- Backend: Flask, JWT Authentication<br>- Databases: MySQL<br>- Other Interests: Data Analysis, AI/ML Integration<br><br>🚀Current Focus<br>- Building scalable web applications with Flask & React<br>- Exploring AI/ML models for real-world problem solving<br>- Strengthening skills in data visualization and statistics<br><br>⚡Beyond Coding<br>- 🏋️ Fitness trainer helping people with transformations<br>- 🏹 Archery & 🚴 Biking enthusiast<br>- 🍰 Budding entrepreneur running a cake shop<br><br>✨ Code. Create. Improve. Repeat.
+# Hi, I'm Kalpesh Nivilkar 👋
 
+### Python Developer | AI & Data Science Enthusiast
 
-## 🌐 Socials:
- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/kalpeshnivilkar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kalpeshnivilkar4@gmail.com) 
+I'm a B.E. student in **Artificial Intelligence & Data Science**, graduating in 2027, with a strong interest in **Python development, backend engineering, data analysis, and AI/ML applications**.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=KalpeshNivilkar&theme=merko&no-frame=false&no-bg=true&margin-w=4)
-
-<div align="center">
-
-<h1>✨ Keep Learning, Keep Building ✨</h1>  
-
-<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-
-</div>
-
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=KalpeshNivilkar&limit=5&theme=dark&combine_all_yearly_contributions=true)
+I enjoy building practical projects that combine software development with data and AI to solve real-world problems.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=KalpeshNivilkar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+* 🎓 B.E. in Artificial Intelligence & Data Science — Graduating 2027
+* 💻 Interested in **Python Development, Backend Development, Data Analysis & AI/ML**
+* 🔧 Experience building applications using **Flask, REST APIs, SQL and JavaScript**
+* 🤖 Exploring **Machine Learning, Generative AI, RAG and AI-powered applications**
+* ⚙️ Interested in **workflow automation using n8n**
+* 📊 Building projects focused on **data analysis, prediction and visualization**
+* 📚 Currently strengthening **DSA, SQL, backend development and cloud technologies**
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming
+
+* Python
+* JavaScript
+* SQL
+
+### Backend Development
+
+* Flask
+* Django
+* FastAPI
+* REST APIs
+* JWT Authentication
+
+### Frontend Development
+
+* HTML5
+* CSS3
+* JavaScript
+* React
+* Bootstrap
+* Jinja
+
+### Data & AI
+
+* NumPy
+* Pandas
+* Matplotlib
+* Scikit-learn
+* Machine Learning
+* Generative AI
+* RAG
+* AI API Integration
+
+### Databases
+
+* MySQL
+* PostgreSQL
+* SQLite
+
+### Automation & Development Tools
+
+* n8n
+* Git
+* GitHub
+* Jupyter
+* VS Code
+* Anaconda
+
+### Cloud & Other Technologies
+
+* AWS
+* Heroku
+* REST APIs
+* JSON
+
+---
+
+## 📌 Featured Projects
+
+### 🏥 MediCost — Medical Insurance Cost Intelligence
+
+Machine learning application for predicting medical insurance costs using patient-related features, with data analysis and visualization.
+
+**Tech:** Python • Flask • Pandas • NumPy • Scikit-learn • Machine Learning
+
+### 🤖 AI Customer Feedback Automation
+
+An AI-powered workflow that analyzes customer feedback, categorizes it using AI, stores the results and automatically sends notifications/replies.
+
+**Tech:** n8n • AI • APIs • Airtable • Slack • Gmail
+
+### 💳 FinTech Transaction Risk Analytics
+
+Data analytics project focused on analyzing financial transactions and identifying patterns related to transaction risk.
+
+**Tech:** Python • SQL • Power BI • Data Analysis
+
+### 🚗 Vehicle Record Management System
+
+Web-based CRUD application for managing vehicle records with search and database functionality.
+
+**Tech:** HTML • CSS • JavaScript • MySQL
+
+---
+
+## 📈 Current Focus
+
+* Building production-style **Python backend applications**
+* Improving **DSA & problem-solving**
+* Learning **Django, FastAPI and PostgreSQL**
+* Developing stronger **SQL and Data Analysis** skills
+* Exploring **Generative AI, RAG and AI-powered applications**
+* Learning **cloud and data engineering fundamentals**
+* Building projects that demonstrate real-world development skills
+
+---
+
+## 💼 Experience
+
+**Software Developer / Python Developer Intern**
+Worked on Python-based applications, REST APIs, database integration, debugging and application development.
+
+**Web Development Intern**
+Worked with HTML, CSS, JavaScript, Angular and API integration to build responsive web applications.
+
+---
+
+## 🏋️ Beyond Coding
+
+When I'm not coding, I work as a **fitness trainer** and enjoy helping people work toward their fitness goals.
+
+Other interests:
+
+* 🏹 Archery
+* 🚴 Biking
+* 🍰 Entrepreneurship
+
+---
+
+## 🌐 Connect With Me
+
+* 💼 LinkedIn: [Kalpesh Nivilkar](https://www.linkedin.com/in/kalpeshnivilkar/)
+* 💻 GitHub: [KalpeshNivilkar](https://github.com/KalpeshNivilkar)
+* 📧 Email: [kalpeshnivilkar4@gmail.com](mailto:kalpeshnivilkar4@gmail.com)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KalpeshNivilkar\&show_icons=true\&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KalpeshNivilkar\&layout=compact\&theme=transparent)
+
+---
+
+### ✨ Code. Create. Improve. Repeat.
